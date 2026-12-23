@@ -1,0 +1,3 @@
+# build/ holds remapped Minecraft and Forge code: never commit it
+build/
+*.class

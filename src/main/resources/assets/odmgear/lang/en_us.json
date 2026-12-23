@@ -1,0 +1,13 @@
+{
+  "item.odmgear.odm_gear": "ODM Gear",
+  "item.odmgear.gas_canister": "Gas Canister",
+  "tooltip.odmgear.gas": "Gas: %s / %s",
+  "tooltip.odmgear.hooks": "Hold [%s] / [%s]: fire the left / right wire and reel in",
+  "tooltip.odmgear.boost": "Hold [%s] in mid-air: gas booster",
+  "tooltip.odmgear.hold": "[%s] while hooked: stop reeling and swing",
+  "tooltip.odmgear.canister": "Right click: refill the ODM gear you are wearing",
+  "hud.odmgear.gas": "Gas %s%%",
+  "key.categories.odmgear": "ODM Gear",
+  "key.odmgear.hook_left": "Left Wire",
+  "key.odmgear.hook_right": "Right Wire"
+}

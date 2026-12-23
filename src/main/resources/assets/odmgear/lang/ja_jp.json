@@ -1,0 +1,13 @@
+{
+  "item.odmgear.odm_gear": "立体機動装置",
+  "item.odmgear.gas_canister": "ガスボンベ",
+  "tooltip.odmgear.gas": "ガス: %s / %s",
+  "tooltip.odmgear.hooks": "[%s] / [%s] 長押し: 左 / 右ワイヤーを射出して巻き取り",
+  "tooltip.odmgear.boost": "空中で [%s] 長押し: ガス噴射",
+  "tooltip.odmgear.hold": "ワイヤー中に [%s]: 巻き取りを止めて振り子移動",
+  "tooltip.odmgear.canister": "右クリック: 装着中の立体機動装置にガスを補充",
+  "hud.odmgear.gas": "ガス %s%%",
+  "key.categories.odmgear": "立体機動装置",
+  "key.odmgear.hook_left": "左ワイヤー",
+  "key.odmgear.hook_right": "右ワイヤー"
+}

@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="odmgear"
+version="1.1.0"
+displayName="ODM Gear"
+description='''
+Vertical maneuvering gear: twin grapple wires and a gas booster.
+'''
+
+[[dependencies.odmgear]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.odmgear]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
